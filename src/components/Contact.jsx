@@ -91,8 +91,8 @@ export default function Contact() {
           {/* Periodic Table Grid */}
           <div className="lg:col-span-5 grid grid-cols-2 gap-4 h-full content-center">
             <ElementCard number="01" symbol="Em" name="Email" value="researcher@pharmacy.edu.bd" delay={0.1} />
-            <ElementCard number="02" symbol="Li" name="LinkedIn" value="/in/research-pharmacist" delay={0.2} />
-            <ElementCard number="03" symbol="Gt" name="GitHub" value="@biotech-dev" delay={0.3} />
+            <ElementCard number="02" symbol="Li" name="LinkedIn" value="https://www.linkedin.com/in/kajol-kibria" delay={0.2} />
+            <ElementCard number="03" symbol="Gt" name="GitHub" value="https://github.com/Kajol-Kibria" delay={0.3} />
             <ElementCard number="04" symbol="Lo" name="Location" value="Dhaka, BD" delay={0.4} />
 
             <motion.div
@@ -103,7 +103,7 @@ export default function Contact() {
               className="col-span-2 mt-4 p-5 md:p-6 rounded-2xl bg-slate-900/40 border border-slate-800/50 backdrop-blur-sm"
             >
               <div className="text-slate-400 font-mono text-xs md:text-sm leading-relaxed">
-                <span className="text-emerald-400">const</span> <span className="text-cyan-400">status</span> = <span className="text-emerald-200 shadow-emerald-500/20 drop-shadow-md">"Actively seeking academic collaborations and computational biology research positions."</span>;
+                <span className="text-emerald-400">const</span> <span className="text-cyan-400">status</span> = <span className="text-emerald-400">"Actively seeking academic collaborations and computational biology research positions."</span>;
               </div>
             </motion.div>
           </div>
@@ -127,26 +127,26 @@ export default function Contact() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
                   <div className="relative group">
-                    <input type="text" id="name" required className="w-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-transparent peer focus:outline-none focus:border-transparent font-mono text-sm" placeholder="Name" />
+                    <input type="text" id="name" required className="w-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-emerald-300 peer focus:outline-none focus:border-transparent font-mono text-sm" placeholder="Name" />
                     <label htmlFor="name" className="absolute left-0 -top-5 text-[10px] font-mono text-emerald-400/50 transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:text-slate-500/0 peer-placeholder-shown:top-2 peer-focus:-top-5 peer-focus:text-[10px] peer-focus:text-emerald-400">SUBJECT_IDENTIFIER</label>
                     <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-400 to-cyan-400 transition-all duration-300 peer-focus:w-full shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
                   </div>
 
                   <div className="relative group">
-                    <input type="email" id="email" required className="w-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-transparent peer focus:outline-none focus:border-transparent font-mono text-sm" placeholder="Email" />
+                    <input type="email" id="email" required className="w-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-emerald-300 peer focus:outline-none focus:border-transparent font-mono text-sm" placeholder="Email" />
                     <label htmlFor="email" className="absolute left-0 -top-5 text-[10px] font-mono text-cyan-400/50 transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:text-slate-500/0 peer-placeholder-shown:top-2 peer-focus:-top-5 peer-focus:text-[10px] peer-focus:text-cyan-400">RETURN_ADDRESS</label>
                     <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-cyan-400 to-emerald-400 transition-all duration-300 peer-focus:w-full shadow-[0_0_10px_rgba(6,182,212,0.5)]" />
                   </div>
                 </div>
 
                 <div className="relative group">
-                  <input type="text" id="subject" required className="w-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-transparent peer focus:outline-none focus:border-transparent font-mono text-sm" placeholder="Topic" />
+                  <input type="text" id="subject" required className="w-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-emerald-300 peer focus:outline-none focus:border-transparent font-mono text-sm" placeholder="Topic" />
                   <label htmlFor="subject" className="absolute left-0 -top-5 text-[10px] font-mono text-emerald-400/50 transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:text-slate-500/0 peer-placeholder-shown:top-2 peer-focus:-top-5 peer-focus:text-[10px] peer-focus:text-emerald-400">RESEARCH_TOPIC</label>
                   <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-400 to-cyan-400 transition-all duration-300 peer-focus:w-full shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
                 </div>
 
                 <div className="relative group h-32">
-                  <textarea id="message" required className="w-full h-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-transparent peer focus:outline-none focus:border-transparent font-mono text-sm resize-none" placeholder="Message"></textarea>
+                  <textarea id="message" required className="w-full h-full bg-transparent border-b border-slate-700/60 py-2 text-white placeholder-emerald-300 peer focus:outline-none focus:border-transparent font-mono text-sm resize-none" placeholder="Message"></textarea>
                   <label htmlFor="message" className="absolute left-0 -top-5 text-[10px] font-mono text-cyan-400/50 transition-all peer-placeholder-shown:text-xs peer-placeholder-shown:text-slate-500/0 peer-placeholder-shown:top-2 peer-focus:-top-5 peer-focus:text-[10px] peer-focus:text-cyan-400">TRANSMISSION_PAYLOAD</label>
                   <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-cyan-400 to-emerald-400 transition-all duration-300 peer-focus:w-full shadow-[0_0_10px_rgba(6,182,212,0.5)]" />
                 </div>

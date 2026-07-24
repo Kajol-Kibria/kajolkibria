@@ -91,9 +91,9 @@ export default function Hero() {
   const line2 = useScramble('Drug Discovery', { duration: 900, delay: 900 });
 
   const stats = [
-    { icon: FlaskConical, label: 'Compounds Studied', value: '240+', color: 'text-emerald-400', delay: 0 },
-    { icon: Dna,          label: 'Research Papers',   value: '18+',  color: 'text-cyan-400',    delay: 150 },
-    { icon: BrainCircuit, label: 'AI Models Built',   value: '12+',  color: 'text-violet-400',  delay: 300 },
+    { icon: FlaskConical, label: 'Compounds Studied', value: '40+', color: 'text-emerald-400', delay: 0 },
+    { icon: Dna,          label: 'Research Papers',   value: '2+',  color: 'text-cyan-400',    delay: 150 },
+    { icon: BrainCircuit, label: 'AI Models Built',   value: '9+',  color: 'text-violet-400',  delay: 300 },
   ];
 
   return (
@@ -119,7 +119,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.8, y: -20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/60 backdrop-blur-md border border-emerald-500/30 text-emerald-300 text-sm font-semibold mb-8 shadow-[0_0_15px_rgba(16,185,129,0.15)]"
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/60 backdrop-blur-md border border-emerald-500/30 text-emerald-300 text-sm font-semibold mb-8"
         >
           <Microscope className="w-4 h-4 text-emerald-400" />
           <span className="tracking-wide">Pharmacy Student &amp; Researcher</span>
@@ -139,7 +139,7 @@ export default function Hero() {
         >
           {line1.text || '\u00A0'}
           <br className="hidden md:block" />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-emerald-300 to-cyan-400 drop-shadow-[0_0_25px_rgba(16,185,129,0.4)] block font-mono">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-emerald-500 to-cyan-500 block font-mono">
             {line2.text || '\u00A0'}
           </span>
         </motion.h1>
@@ -152,7 +152,7 @@ export default function Hero() {
           className="text-lg sm:text-xl md:text-2xl text-slate-300/90 max-w-2xl mb-12 leading-relaxed font-light"
         >
           Based in Bangladesh. Blending biological sciences with computational power. Specializing in{' '}
-          <strong className="text-emerald-300 font-medium">CADD, AI in Drug Discovery, CRISPR</strong>, and Bioinformatics to solve modern therapeutic challenges.
+          <strong className="text-emerald-500 font-semibold">CADD, AI in Drug Discovery, Machine Learning and Bioinformatics</strong> to solve modern therapeutic challenges.
         </motion.p>
 
         {/* CTA Buttons with magnetic effect */}

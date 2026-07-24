@@ -3,7 +3,7 @@ import { useRef, useMemo, useState, useEffect } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 
-const PARTICLE_COUNT = 12000;
+const PARTICLE_COUNT = 6000;
 
 // ─── SHAPE GENERATORS ─────────────────────────────────────────────────────────
 
@@ -235,9 +235,7 @@ function ParticleField({ theme, mousePos }) {
   }, []);
 
   const shapes = useMemo(() => [
-    createSphere(), createDNA(), createChromosome(), createCellDivision(),
-    createRNA(), createNeural(), createVirusCapsid(), createProtein(),
-    createCircos(), createTorus(),
+    createSphere(), createDNA(), createChromosome()
   ], []);
 
   // Per-particle attributes computed once
@@ -390,8 +388,8 @@ export default function ParticleBackground({ theme }) {
   }, []);
 
   const wrapperClass = theme === 'light'
-    ? 'fixed inset-0 z-0 pointer-events-none opacity-70 mix-blend-multiply'
-    : 'fixed inset-0 z-0 pointer-events-none opacity-60 mix-blend-screen';
+    ? 'hidden md:block fixed inset-0 z-0 pointer-events-none opacity-70 mix-blend-multiply'
+    : 'hidden md:block fixed inset-0 z-0 pointer-events-none opacity-60 mix-blend-screen';
 
   return (
     <div className={wrapperClass}>

@@ -7,6 +7,7 @@ import Projects from '../src/components/Projects';
 import Contact from '../src/components/Contact';
 
 export default function PortfolioApp() {
+
   return (
     <>
       <Hero />

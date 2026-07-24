@@ -9,7 +9,7 @@ const navLinks = [
   { name: 'About',    href: '/#about',    section: 'about'    },
   { name: 'Skills',   href: '/#skills',   section: 'skills'   },
   { name: 'Projects', href: '/#projects', section: 'projects' },
-  { name: 'Web Dev',  href: '/web-projects', section: null    },
+  // { name: 'Web Dev',  href: '/web-projects', section: null    },
   { name: 'Contact',  href: '/#contact',  section: 'contact'  },
 ];
 
@@ -68,7 +68,7 @@ export default function Navbar({ theme, onToggleTheme }) {
     <header
       className={`fixed top-0 w-full z-50 transition-all duration-500 ${
         isScrolled
-          ? 'bg-slate-950/80 backdrop-blur-xl border-b border-white/5 py-3 shadow-[0_8px_32px_rgba(0,0,0,0.3)]'
+          ? 'bg-slate-950/80 backdrop-blur-xl border-b border-white/5 py-3 shadow-[0_8px_32px_rgba(0,0,0,0.1)]'
           : 'bg-transparent py-5'
       }`}
     >
@@ -84,8 +84,8 @@ export default function Navbar({ theme, onToggleTheme }) {
                 onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               >
                 <motion.div
-                  animate={{ rotate: [0, 360] }}
-                  transition={{ duration: 12, repeat: Infinity, ease: 'linear' }}
+                  // animate={{ rotate: [0, 360] }}
+                  // transition={{ duration: 12, repeat: Infinity, ease: 'linear' }}
                 >
                   <Dna className="w-7 h-7" />
                 </motion.div>
@@ -116,7 +116,7 @@ export default function Navbar({ theme, onToggleTheme }) {
                   {isActive && (
                     <motion.span
                       layoutId="nav-active-pill"
-                      className="absolute inset-0 rounded-lg bg-emerald-500/10 border border-emerald-500/20"
+                      className="absolute inset-0 bg-emerald-500/5 border border-emerald-500/10 rounded-full"
                       transition={{ type: 'spring', stiffness: 300, damping: 30 }}
                     />
                   )}

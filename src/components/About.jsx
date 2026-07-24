@@ -91,9 +91,9 @@ export default function About() {
             {/* Stats row */}
             <div className="flex flex-wrap gap-6 mb-10">
               {[
-                { value: 240, suffix: '+', label: 'Compounds Studied', color: 'text-emerald-400' },
-                { value: 18,  suffix: '+', label: 'Research Papers',   color: 'text-cyan-400'    },
-                { value: 3,   suffix: '+', label: 'Years Experience',  color: 'text-violet-400'  },
+                { value: 40, suffix: '+', label: 'Compounds Studied', color: 'text-emerald-400' },
+                { value: 2,  suffix: '+', label: 'Research Papers',   color: 'text-cyan-400'    },
+                // { value: 3,   suffix: '+', label: 'Years Experience',  color: 'text-violet-400'  },
               ].map((s) => (
                 <div key={s.label} className="flex flex-col">
                   <span className={`text-3xl font-bold ${s.color} tabular-nums`}>
